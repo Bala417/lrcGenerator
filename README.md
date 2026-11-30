@@ -1,19 +1,37 @@
-# React + Vite
+Offline LRC Generator 🎵
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An offline tool for creating synchronized LRC (lyrics) files using manual timestamp stamping. Load your song and lyrics, tap along to the beat to stamp timestamps, and export a fully formatted .lrc file — complete with automatically propagated song metadata.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    🎧 100% Offline – No internet connection required. All processing happens locally.
 
-## React Compiler
+    ⏱️ Manual Timestamp Stamping – Tap a key/button in sync with the song to stamp each lyric line.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+    📝 Bring Your Own Content – Provide your own audio file and lyrics text.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+    🏷️ Auto Metadata Propagation – Song metadata (title, artist, album, etc.) is automatically written into the LRC header and propagated across the file.
 
-## Expanding the Oxlint configuration
+    📤 Standard LRC Export – Generates clean, compatible .lrc files usable in most music players.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+    🎚️ Line-by-Line Control – Fine-tune, re-stamp, or edit individual timestamps.
+
+    🪶 Lightweight – No heavy dependencies; runs anywhere.
+
+🕹️ Usage
+
+    Load your song – Select the audio file from your local drive.
+
+    Load lyrics – Paste or import lyrics text (one line per line).
+
+    Enter metadata – Fill in title, artist, album (or let it auto-detect from the filename/tags).
+
+    Play and stamp – Start playback and press the stamp key (e.g. Space) at the start of each line.
+
+    Review – Adjust any timestamps manually if needed.
+
+    Export – Save the .lrc file alongside your audio file.
+
+📄 License
+
+This project is licensed under the MIT License.
