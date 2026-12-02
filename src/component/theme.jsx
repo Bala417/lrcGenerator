@@ -50,8 +50,8 @@ const Theme = () => {
                 type="radio"
                 name="theme-dropdown"
                 className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
-                aria-label="Cyberpunk"
-                value="cyberpunk"
+                aria-label="Emerald"
+                value="emerald"
                 onClick={closeDropdown}
               />
             </li>
@@ -71,8 +71,98 @@ const Theme = () => {
                 type="radio"
                 name="theme-dropdown"
                 className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Corporate"
+                value="corporate"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
                 aria-label="Aqua"
                 value="aqua"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Synthwave"
+                value="synthwave"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Retro"
+                value="retro"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Halloween"
+                value="halloween"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Garden"
+                value="garden"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Forest"
+                value="forest"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Pastel"
+                value="pastel"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Fantasy"
+                value="fantasy"
+                onClick={closeDropdown}
+              />
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="theme-dropdown"
+                className="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+                aria-label="Dracula"
+                value="dracula"
                 onClick={closeDropdown}
               />
             </li>

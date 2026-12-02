@@ -35,11 +35,11 @@ const LyricsPreview = ({ lyricsTextArray }) => {
 
   console.log("lyrics", lyric);
   return (
-    <div className="bg-base-100 p-3 rounded-xl text-primary font-semibold">
+    <div className="bg-base-100 p-3 rounded-xl text-primary font-semibold   ">
       <h1>PREVIEW</h1>
 
       <textarea
-        className="textarea h-90 text-xs text-nowrap"
+        className="textarea h-90 text-xs text-nowrap w-full "
         placeholder="Lyrics"
         disabled
         value={lyric}

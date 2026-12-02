@@ -39,13 +39,13 @@ const MetaData = ({ isAudioFileChanged }) => {
   return (
     <div className="p-5 bg-base-100 my-3 rounded-xl">
       <form onSubmit={handleSubmit(onSubmit)}>
-        <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4 ">
+        <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-full sm:w-xs border p-4  m-auto">
           <legend className="fieldset-legend">Meta Data </legend>
 
           <label className="label">Artist (ar)</label>
           <input
             type="text"
-            className="input input-sm"
+            className="input input-sm w-full"
             {...register("artist")}
             placeholder="Singer, lyrist etc"
           />

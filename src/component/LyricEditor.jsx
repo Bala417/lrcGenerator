@@ -85,7 +85,7 @@ const LyricEditor = ({ setLyricsTextArray, lyricsTextArray }) => {
             2. Paste Lyrics
           </h1>
           <textarea
-            className="textarea h-130 w-full "
+            className="textarea h-100 w-full "
             spellCheck={false}
             placeholder="Paste the lyrics here + click NEXT button for time stamping"
             value={lyricsText}
@@ -115,7 +115,7 @@ const LyricEditor = ({ setLyricsTextArray, lyricsTextArray }) => {
           <h1 className="p-2 font-semibold text-primary text-xl">
             3. Lyrics Stamping
           </h1>
-          <div className="h-130 overflow-scroll">
+          <div className="h-100 overflow-scroll">
             {lyricsTextArray?.map((lyricSentence, index) => {
               //   console.log("lyricSentence", lyricSentence);
               return (
@@ -131,21 +131,18 @@ const LyricEditor = ({ setLyricsTextArray, lyricsTextArray }) => {
           </div>
           <div className="flex gap-5 justify-center">
             <button
-              className="btn  btn-primary btn-outline"
+              className="btn   "
               onClick={() => setDisplayMode("editorMode")}
             >
               Back
             </button>
             <button
-              className="btn  btn-secondary btn-outline"
+              className="btn  btn-secondary"
               onClick={handleTimestampRemove}
             >
               Reset
             </button>
-            <button
-              className="btn  btn-secondary btn-outline"
-              onClick={handleLrcExport}
-            >
+            <button className="btn  btn-primary " onClick={handleLrcExport}>
               Download .lrc
             </button>
             {/* 

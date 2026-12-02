@@ -15,8 +15,8 @@ const Home = () => {
 
   return (
     <div className="bg-base-300 flex gap-5 ">
-      <div className="w-[70%]  m-auto flex  gap-5 ">
-        <div className="w-[70%] flex flex-col  mt-3 rounded-xl bg-base-200">
+      <div className="2xl:w-[70%] w-full flex m-auto flex-col lg:flex-row  gap-5 ">
+        <div className="2xl:w-[70%] w-full flex flex-col  mt-3 rounded-xl bg-base-200">
           <AudioManager setIsAudioFileChanged={setIsAudioFileChanged} />
           <AudioPlayer
             isAudioFileChanged={isAudioFileChanged}

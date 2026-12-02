@@ -113,7 +113,7 @@ export default function AudioPlayer({
   };
 
   return (
-    <div className="card w-ful m-3  bg-base-200 shadow-xl border border-base-300">
+    <div className="card w-full m-3  bg-base-200 shadow-xl border border-base-300">
       <div className="card-body  gap-4 p-2">
         {/* Track Info */}
         <div className="flex items-center justify-between">
